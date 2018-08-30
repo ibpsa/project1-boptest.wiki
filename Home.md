@@ -1,4 +1,4 @@
-Welcome to the project1-boptest wiki!
+This public wiki is used to organize BOPTEST development. 
 
 [Use Cases](UseCases)
 
