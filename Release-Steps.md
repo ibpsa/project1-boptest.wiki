@@ -27,6 +27,15 @@ Software
 
 12. Update version number to #.X.X. in each ``submit.json`` reference unit test result for each test case (e.g. in the file ``testing/references/bestest_air/submit.json``.
 
+Service
+-------
+1. Create a branch from ``boptest-service`` called ``issue#_vXYZ_service`` where # is the number of the issue related to the release preparation and XYZ is the target version number.
+2. Merge the main release tag into the ``issue#_vXYZ_service`` branch.
+3. If not already current, update ``provision/boptest_submit/boptest_submit.py`` with the current test case information.
+4. Make a PR to the ``boptest-service`` branch, pass unit tests, and merge the PR.
+5. Create a new tag from ``boptest-service`` with the name vX.X.X-service.
+6. Invoke a GitHub action (TBD) to deploy the release tag.
+
 Website
 -------
 1. Update text on ``Software`` page to reflect latest version number and release date.
