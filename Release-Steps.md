@@ -21,11 +21,11 @@ Software
 
 9. Create a branch from the main called issue#_vXYZ_post
 
-10. Update ``version.txt`` to #.X.X as appropriate.
+10. Update ``version.txt`` to #.x.x as appropriate.
 
-11. Update ``releasenotes.md`` to add new header with #.X.X and XX/XX/XXXX date.
+11. Update ``releasenotes.md`` to add new header with #.x.x and xx/xx/xxxx date.
 
-12. Update version number to #.X.X. in each ``submit.json`` reference unit test result for each test case (e.g. in the file ``testing/references/bestest_air/submit.json``.
+12. Update version number to #.x.x in each ``submit.json`` reference unit test result for each test case (e.g. in the file ``testing/references/bestest_air/submit.json``.
 
 Service
 -------
