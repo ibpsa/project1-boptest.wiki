@@ -49,6 +49,8 @@ Website
 
 3. Add new contributors to ``Contributors`` page.
 
-4. Update user guide to reflect latest version.
+4. Add new news post and link to GitHub release highlights and release notes.
 
-5. Update design documentation to reflect latest version.
+5. Update user guide to reflect latest version.
+
+6. Update design documentation to reflect latest version.
