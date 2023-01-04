@@ -51,6 +51,6 @@ Website
 
 4. Add new news post and link to GitHub release highlights and release notes.
 
-5. Update user guide to reflect latest version.
+5. Update user guide to reflect latest version, including text and sphinx configuration file.
 
 6. Update design documentation to reflect latest version.
