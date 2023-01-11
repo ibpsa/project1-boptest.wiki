@@ -21,11 +21,11 @@ Software
 
 9. Create a branch from the main called issue#_vXYZ_post
 
-10. Update ``version.txt`` to #.x.x as appropriate.
+10. Update ``version.txt`` to ``<new version number>-dev`` as appropriate.
 
-11. Update ``releasenotes.md`` to add new header with #.x.x and xx/xx/xxxx date.
+11. Update ``releasenotes.md`` to add new header with ``<new version number>-dev`` and xx/xx/xxxx date.
 
-12. Update version number to #.x.x in each ``submit.json`` reference unit test result for each test case (e.g. in the file ``testing/references/bestest_air/submit.json``.
+12. Update version number to ``<new version number>-dev`` in each ``submit.json`` reference unit test result for each test case (e.g. in the file ``testing/references/bestest_air/submit.json``.  Also update ``r_dev`` in ``test_get_version()`` in ``testing/utilities.py`` to ``<new version number>-dev``.
 
 Service
 -------
