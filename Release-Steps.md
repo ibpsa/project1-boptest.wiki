@@ -17,7 +17,7 @@ Software
 
 7. Update date on ``releasenotes.md`` and merge PR.
 
-8. Create new tag on main branch with version number and link to release notes in comment area.
+8. Create new release with tag based on main branch with version number and link to release notes in comment area.
 
 9. Create a branch from the main called issue#_vXYZ_post
 
