@@ -27,6 +27,8 @@ Software
 
 12. Update version number to ``<new version number>-dev`` in each ``submit.json`` reference unit test result for each test case (e.g. in the file ``testing/references/bestest_air/submit.json``.  Also update ``r_dev`` in ``test_get_version()`` in ``testing/utilities.py`` to ``<new version number>-dev``.
 
+13. Make PR to main branch, pass unit tests, merge PR, and close issue#_vXYZ.
+
 Service
 -------
 1. Create a branch from ``boptest-service`` called ``issue#_vXYZ_service`` where # is the number of the issue related to the release preparation and XYZ is the target version number.
