@@ -29,19 +29,11 @@ Software
 
 13. Make PR to main branch, pass unit tests, merge PR, and close issue #.
 
-Service
--------
-1. Create a branch from ``boptest-service`` called ``issue#_vXYZ_service`` where # is the number of the issue related to the release preparation and XYZ is the target version number.
+Deploy Public Web Service
+-------------------------
+1. The tag of the new release in the steps above will invoke a GitHub action to build and publish images of web and worker as [ibpsa packages](https://github.com/orgs/ibpsa/packages) with the release tag.
 
-2. Merge the main release tag into the ``issue#_vXYZ_service`` branch.
-
-3. If not already current, update ``provision/boptest_submit/boptest_submit.py`` with the current test case information.
-
-4. Make a PR to the ``boptest-service`` branch, pass unit tests, and merge the PR.
-
-5. Create a new tag from ``boptest-service`` with the name vX.X.X-service.
-
-6. Invoke a GitHub action (TBD) to deploy the release tag.
+2. TBD
 
 Website
 -------
