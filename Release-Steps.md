@@ -9,7 +9,7 @@ Software
 
 3. Update latest version in ``releasenotes.md`` to the new version number.
 
-4. Update version number in each ``submit.json`` reference unit test result for each test case (e.g. in the file ``testing/references/bestest_air/submit.json``.
+4. Update version number in each ``submit.json`` reference unit test result for each test case (e.g. in the file ``testing/references/bestest_air/submit.json``.  Also update ``version`` tag in OpenAPI spec (currently in PR).
 
 5. Add any new contributors to ``contributors.md``.
 
@@ -25,7 +25,7 @@ Software
 
 11. Update ``releasenotes.md`` to add new header with ``<new version number>-dev`` and xx/xx/xxxx date.
 
-12. Update version number to ``<new version number>-dev`` in each ``submit.json`` reference unit test result for each test case (e.g. in the file ``testing/references/bestest_air/submit.json``.  Also update ``r_dev`` in ``test_get_version()`` in ``testing/utilities.py`` to ``<new version number>-dev``.
+12. Update version number to ``<new version number>-dev`` in each ``submit.json`` reference unit test result for each test case (e.g. in the file ``testing/references/bestest_air/submit.json``.  Also update ``r_dev`` in ``test_get_version()`` in ``testing/utilities.py`` to ``<new version number>-dev``. Also update ``version`` tag in OpenAPI spec (currently in PR).
 
 13. Make PR to main branch, pass unit tests, merge PR, and close issue #.
 
